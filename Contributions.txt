@@ -1,0 +1,17 @@
+﻿Summary statement of each team member’s contributions:
+
+
+Christian Matinkovich:
+Christian was responsible for implementing the linear probe and partial fine-tuning experiments using the DINOv3 Vision Transformer model. He developed the training and evaluation pipeline for these experiments, analyzed model performance, and contributed results for comparison with baseline methods. In addition, Christian assisted in preparing presentation slides related to the DINOv3 model and contributed to the technical sections of the final report and project status updates.
+
+
+Bhavya Chavali:
+Bhavya was responsible for the exploratory data analysis, dataset understanding, and project organization. She conducted detailed visual and statistical examinations.  In addition to her analytical contributions, Bhavya collaborated closely with William in implementing and validating the kNN classifier across both transformer backbones.  She also documented meeting notes, organized task assignments for each checkpoint, and ensured effective communication and planning throughout the project timeline.
+
+
+William Zheng:
+William served as the team lead and played an important role in the technical development and overall coordination of the project. William worked on the k-Nearest Neighbors (kNN) classifier experiments for both the ViT-Base and DINOv3 models, including embedding extraction, hyperparameter tuning, model evaluation, and result interpretation. He worked on visualizing the results from all models, generating performance plots, embedding distributions, and comparative metrics. He also assisted team members with debugging, reviewing code, model training pipelines, and reproducibility across different experimentation setups.
+
+
+Matthew Wainland:
+Matthew was responsible for dataset selection, preprocessing, and segmentation. He implemented the patch-extraction and labeling pipeline, including stratified train–validation splitting to ensure balanced and consistent evaluation across all experiments. In addition, he implemented the ViT-Base linear probe model, conducted training and evaluation, and contributed to performance analysis. Matthew also assisted in writing the presentation slides, helping communicate the technical methods, results, and broader conservation impact of the work.
